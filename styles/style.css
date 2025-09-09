@@ -1,0 +1,216 @@
+html, body
+{
+   font-family: 'Montserrat';
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, #bf14ce,#3f1aad ,#559dc9);
+}
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main
+{
+    display: flex;
+    width: 70%;
+    height: 95%;
+    justify-content: center;
+    align-items: center;
+}
+main div
+{
+  box-sizing: border-box;
+ min-height: auto;
+ height: auto;
+}
+
+#main-banner
+{
+    box-sizing: border-box;
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(0, 0, 255, 0.363), rgba(0,0,255,0.5)), 
+    url(/imgs/bg-form.jpg);
+   
+    background-size: cover;
+background-position: center;
+  
+    font-size: 2rem;
+    color: #eeeeee;
+    flex: 1;
+   
+}
+#main-banner h1
+{
+    padding: 0 1.5rem;
+    font-size: 4rem;
+    display: flex;
+    width: 100%;
+}
+
+
+#register-form
+{
+    background-color: #eeeeee;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0.5rem 0.5rem;
+    height: 100%;
+   overflow-y: scroll;
+}
+.light
+{
+  color: #7f7d86;
+    font-size: 0.9rem;
+    width: 90%;
+}
+form
+{
+    width: 90%;
+    height: 80%;
+
+}
+form *
+{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+   
+}
+form input[type="text"],
+form input[type="email"],
+form input[type="password"]
+{
+border: none;
+background-color: #eeeeee;
+width: 90%;
+
+}
+#register-form input
+{
+   border-bottom: 1px solid lightgray;
+   padding-bottom: 0.7rem;
+}
+
+input:focus
+{
+    border: none;
+    outline: none;
+}
+p
+{
+    width: 90%;
+}
+#register-form h1
+{
+    padding: 0 0.5rem;
+    text-align: center;
+}
+#more-info
+{
+    font-weight: bolder;
+    opacity: 1;
+    color: black;
+    cursor: pointer;
+}
+#register-form #submit-btn
+{
+    display: flex;
+    align-self: flex-end;
+    justify-self: end;
+}
+#submit-btn
+{
+    margin-top: 1rem;
+    width: 20%;
+
+    left: 70%;
+    display: flex;
+    background-color: rgb(109, 226, 77);
+    color: white;
+    font-weight: bold;
+    justify-content: center;
+    padding: 1rem 3rem;
+    border-radius: 1.5rem;
+    opacity: 0.9;
+    cursor: pointer;
+    border: none;
+    border: 1px solid lightgray;
+   
+}
+#submit-btn:hover
+{
+    opacity: 1;
+    cursor: pointer;
+}
+#password-box
+{
+    border: 1px solid lightgreen;
+    font-size: 0.8rem;
+    text-align: center;
+    margin: 1rem 0;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ box-sizing: border-box;
+
+
+  height: 10%;
+}
+#password-box p
+{
+    margin: 0;
+    margin: 0.3rem;
+}
+.strong
+{
+    font-weight: bold;
+}
+#password-generator-box
+{
+   height: auto;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+}
+#password-generator-box section
+{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+   height: 10%;
+}
+#password-generator-box input
+{
+    width: 20%;
+}
+
+#generate-password-btn
+{
+width: 50%;
+border: none;
+margin: 1rem;
+font-weight: bold;
+padding: 1rem 0.5rem;
+border: 1px solid lightgray;
+background-color: rgb(146, 255, 127);
+border-radius: 2rem;
+cursor: pointer;
+opacity: 0.9;
+}
+#generate-password-btn:hover
+{
+ opacity: 1;   
+}
